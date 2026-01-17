@@ -1,0 +1,63 @@
+class AppIcons {
+
+  static const String basePath ="assets/icons/";
+
+  static const String icBackArrow = "${basePath}ic_back_arrow.svg";
+  static const String icClose = "${basePath}ic_close.svg";
+  static const String icNotification = "${basePath}ic_notification.svg";
+  static const String icTriangle = "${basePath}ic_triangle.svg";
+  static const String icNoInternet = "${basePath}ic_no_internet.svg";
+  static const String icDrawer = "${basePath}ic_drawer.svg";
+  static const String icPremium = "${basePath}ic_premium.svg";
+  static const String icAbout = "${basePath}ic_about.svg";
+  static const String icPhone = "${basePath}ic_phone.svg";
+  static const String icPhone2 = "${basePath}ic_phone_2.svg";
+  static const String icPhone3 = "${basePath}ic_phone_3.svg";
+  static const String icShare = "${basePath}ic_share.svg";
+  static const String icShare2 = "${basePath}ic_share_2.svg";
+  static const String icStar = "${basePath}ic_star.svg";
+  static const String icGoogle = "${basePath}ic_google.svg";
+  static const String icApple = "${basePath}ic_apple.svg";
+  static const String icApple2 = "${basePath}ic_apple_2.svg";
+  static const String icNoData = "${basePath}ic_no_data.svg";
+  static const String icNoData2 = "${basePath}ic_no_data_2.svg";
+  static const String icSomethingWentWrong = "${basePath}ic_something_went_wrong.svg";
+  static const String icUpdateApp = "${basePath}ic_update_app.svg";
+  static const String icEdit = "${basePath}ic_edit.svg";
+  static const String icInfo = "${basePath}ic_info.svg";
+  static const String icNoAlerts = "${basePath}ic_no_alert.svg";
+  static const String icClock = "${basePath}ic_clock.svg";
+  static const String icClock2 = "${basePath}ic_clock_2.svg";
+  static const String icAdd = "${basePath}ic_add.svg";
+  static const String icSearch = "${basePath}ic_search.svg";
+  static const String icHigh = "${basePath}ic_high.svg";
+  static const String icLow = "${basePath}ic_low.svg";
+  static const String icNotification2 = "${basePath}ic_notification_2.svg";
+  static const String icNotification3 = "${basePath}ic_notification_3.svg";
+  static const String icNotification4 = "${basePath}ic_notification_4.svg";
+  static const String icSettings = "${basePath}ic_settings.svg";
+  static const String icDelete = "${basePath}ic_delete.svg";
+  static const String icBullish = "${basePath}ic_bullish.svg";
+  static const String icBearish = "${basePath}ic_bearish.svg";
+  static const String icLock = "${basePath}ic_lock.svg";
+  static const String icFilter = "${basePath}ic_filter.svg";
+  static const String icCalendar = "${basePath}ic_calendar.svg";
+  static const String icNoFilter = "${basePath}ic_no_filter.svg";
+  static const String icSignOut = "${basePath}ic_sign_out.svg";
+  static const String icAd = "${basePath}ic_ad.svg";
+  static const String icNoNotification = "${basePath}ic_no_notification.svg";
+  static const String icSplash = "${basePath}ic_splash.svg";
+  static const String icPlay = "${basePath}ic_play.svg";
+  static const String icUpgrade = "${basePath}ic_upgrade.svg";
+  static const String icUpgrade2 = "${basePath}ic_upgrade_2.svg";
+  static const String icProfile = "${basePath}ic_profile.svg";
+  static const String icMail = "${basePath}ic_mail.svg";
+  static const String icStars = "${basePath}ic_stars.svg";
+  static const String icReferFriend = "${basePath}ic_refer_friend.svg";
+  static const String icRate = "${basePath}ic_rate.svg";
+  static const String icProfile2 = "${basePath}ic_profile_2.svg";
+  static const String icSignInCandles = "${basePath}ic_sigin_candles.svg";
+  static const String icMail2 = "${basePath}ic_mail_2.svg";
+  static const String icVerifyPhoneNo = "${basePath}ic_verify_phone.svg";
+
+}

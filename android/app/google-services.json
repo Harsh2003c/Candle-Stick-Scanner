@@ -1,0 +1,104 @@
+{
+  "project_info": {
+    "project_number": "371119928581",
+    "firebase_url": "https://candlestick-scanner.firebaseio.com",
+    "project_id": "candlestick-scanner",
+    "storage_bucket": "candlestick-scanner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371119928581:android:7db17afa21f1373a40b36c",
+        "android_client_info": {
+          "package_name": "candlestickscanner.multiicon.in"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "371119928581-7dek10ipe5dp575jhhobgt7buvdigc26.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "bb33a641acfdad3721e4dc48b182c62b864b78d5"
+          }
+        },
+        {
+          "client_id": "371119928581-9tbm9a3f5hpklpqu67vu7jga22b6qd6f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "550d1dfdca428aa8bc4d769859fff8bbe4df2875"
+          }
+        },
+        {
+          "client_id": "371119928581-bgmc8jeiqkjtodm1op1ru6f0ung6deg1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "12c314a37d51a90d21e5aff6310f14234b073b1a"
+          }
+        },
+        {
+          "client_id": "371119928581-bih9kkd3o8270ftlg7dv0svth4339ok0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "e6e9c29c59bb68bb465a3b5f717df43316f9bf12"
+          }
+        },
+        {
+          "client_id": "371119928581-cie6jcmspcvrbfhcu73k0qiq07umkq74.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "e2a1e9d277efd3bc80f09fc60534d6edbf3829f5"
+          }
+        },
+        {
+          "client_id": "371119928581-fhb4rpupf9vqgin79rd390mcctoa2g85.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "1f48f3b66915fac9bdc6969c4afe7e6872ae1590"
+          }
+        },
+        {
+          "client_id": "371119928581-oc3lseg21625sl70mb9oe2ifau1f75cu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "candlestickscanner.multiicon.in",
+            "certificate_hash": "2470bb3e1baeb53510327a3fb35afacd12bd85a7"
+          }
+        },
+        {
+          "client_id": "371119928581-c2egu0v2534j4fvb32p8dgd8s82k0918.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvzBhoBTwOeQbT0Wmdbd81Gezcs6QUSVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "371119928581-c2egu0v2534j4fvb32p8dgd8s82k0918.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "371119928581-baqjdpk64gni6hp4c7st01sdrq0rbun6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "candlestickscanner.multiicon.in"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-2396998766085294~9441379788"
+    }
+  ],
+  "configuration_version": "1"
+}

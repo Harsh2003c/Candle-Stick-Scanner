@@ -1,0 +1,40 @@
+<svg width="92" height="99" viewBox="0 0 92 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M92 78.8828L90.836 68.5559L82.4746 74.7274L92 78.8828ZM61 36.8828L60.2759 37.4173L86.4657 72.9002L87.1898 72.3658L87.9139 71.8313L61.7241 36.3483L61 36.8828Z" fill="#AE1E1E"/>
+<g opacity="0.7">
+<path d="M32 16L32 62" stroke="#26D926" stroke-width="1.97307" stroke-linecap="round"/>
+<g filter="url(#filter0_d_3779_13532)">
+<rect x="26" y="23" width="12" height="32" fill="#26D926"/>
+</g>
+</g>
+<g opacity="0.7">
+<path d="M51 36L51 82" stroke="#D92626" stroke-width="1.97307" stroke-linecap="round"/>
+<g filter="url(#filter1_d_3779_13532)">
+<rect x="45" y="43" width="12" height="32" rx="1" fill="#D92626"/>
+</g>
+</g>
+<line opacity="0.8" x1="15" y1="34.8828" x2="15" y2="58.8828" stroke="#1B981B" stroke-width="2"/>
+<line opacity="0.8" x1="1" y1="55.8828" x2="1" y2="79.8828" stroke="#1B981B" stroke-width="2"/>
+<line opacity="0.8" x1="8" y1="43.8828" x2="8" y2="67.8828" stroke="#1B981B" stroke-width="2"/>
+<defs>
+<filter id="filter0_d_3779_13532" x="3" y="0" width="58" height="78" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="11.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.129412 0 0 0 0 0.623529 0 0 0 0 0.137255 0 0 0 0.7 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3779_13532"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3779_13532" result="shape"/>
+</filter>
+<filter id="filter1_d_3779_13532" x="21.2" y="19.2" width="59.6" height="79.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="11.9"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.85098 0 0 0 0 0.14902 0 0 0 0 0.14902 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3779_13532"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3779_13532" result="shape"/>
+</filter>
+</defs>
+</svg>
