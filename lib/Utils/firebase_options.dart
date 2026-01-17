@@ -26,9 +26,9 @@ class DefaultFirebaseOptions {
   }
 
   static FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDSSgN-yWkIjBmUP2Qo2CqdBpwZGmmrv70',
-    appId: '1:96311806892:android:c8152419226d4f701a4809',
-    projectId: 'css-test-cf3da',
+    apiKey: '',
+    appId: '',
+    projectId: '',
     messagingSenderId: "",
     storageBucket: "",
   );
